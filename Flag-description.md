@@ -1,1 +1,1 @@
-`save_bursts`
+[`save_bursts`](save_bursts.md)
